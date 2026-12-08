@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT HERE: the title shows on the browser tab and in Google results -->
+  <title>Birah's Gold | Premium garri, carefully packed</title>
+  <meta name="description" content="Birah's Gold by Ribirada Global. Natural, stone free garri in 1 kg, 2 kg and 5 kg packs. Order on WhatsApp.">
+  <!-- Fonts: Playfair Display (headings) and Inter (body) -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== 1. NAVIGATION BAR ========== -->
+  <header class="site-header">
+    <a class="logo" href="#top">Birah's Gold</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <a href="#products">Our packs</a>
+      <a href="#why">Why Birah's Gold</a>
+      <a href="#how">How to order</a>
+      <a href="#faq">Questions</a>
+      <a class="nav-order" href="#order">Order now</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ========== 2. HERO (first thing visitors see) ========== -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="hero-intro">Introducing</p>
+        <h1>Birah's Gold</h1>
+        <!-- EDIT HERE: your main line -->
+        <p class="hero-line">Premium garri, carefully packed.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-gold" href="#order">Order on WhatsApp</a>
+          <a class="btn btn-outline" href="#products">See our packs</a>
+        </div>
+      </div>
+      <!-- EDIT HERE: replace images/hero-garri.jpg with your own photo (keep the same file name or change it here) -->
+      <img class="hero-photo" src="images/hero-garri.jpg" alt="Cassava roots and a bowl of garri">
+    </section>
+
+    <!-- ========== 3. OUR PACKS ========== -->
+    <section class="section" id="products">
+      <h2>Choose your pack</h2>
+      <p class="section-note">Small packs for one person, bigger packs for the whole household.</p>
+      <div class="pack-row">
+
+        <!-- Each pack is one "article". Copy one to add a new size. data-size must match the sizes in js/script.js -->
+        <article class="pack-item">
+          <div class="pack pack-small"><span>Birah's</span><b>Gold</b><i>1 kg</i></div>
+          <h3>1 kg pack</h3>
+          <p class="price" data-size="1 kg">Message us for price</p>
+          <p>Ideal for students and single households.</p>
+          <button class="btn btn-green choose-pack" data-size="1 kg">Order this pack</button>
+        </article>
+
+        <article class="pack-item">
+          <div class="pack pack-medium"><span>Birah's</span><b>Gold</b><i>2 kg</i></div>
+          <h3>2 kg pack</h3>
+          <p class="price" data-size="2 kg">Message us for price</p>
+          <p>A good size for small families.</p>
+          <button class="btn btn-green choose-pack" data-size="2 kg">Order this pack</button>
+        </article>
+
+        <article class="pack-item">
+          <div class="pack pack-large"><span>Birah's</span><b>Gold</b><i>5 kg</i></div>
+          <h3>5 kg pack</h3>
+          <p class="price" data-size="5 kg">Message us for price</p>
+          <p>Stock up for the whole household.</p>
+          <button class="btn btn-green choose-pack" data-size="5 kg">Order this pack</button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ========== 4. WHY BIRAH'S GOLD ========== -->
+    <section class="section section-sand" id="why">
+      <h2>What you get in every pack</h2>
+      <div class="why-row">
+        <div class="why-item"><h3>100% natural</h3><p>Made from cassava. Nothing else is added.</p></div>
+        <div class="why-item"><h3>Stone free</h3><p>Every batch is sieved and checked before it is packed.</p></div>
+        <div class="why-item"><h3>Carefully packed</h3><p>Sealed in clean packs, ready for your kitchen.</p></div>
+      </div>
+    </section>
+
+    <!-- ========== 5. HOW TO ORDER (a real sequence, so the steps are numbered) ========== -->
+    <section class="section" id="how">
+      <h2>How to order</h2>
+      <ol class="steps">
+        <li>Fill in the order form below.</li>
+        <li>WhatsApp opens with your order already written. Tap send.</li>
+        <li>We confirm the price and delivery, then you pay and receive your garri.</li>
+      </ol>
+    </section>
+
+    <!-- ========== 6. ORDER FORM (sends the order to WhatsApp) ========== -->
+    <section class="section section-green" id="order">
+      <h2>Place your order</h2>
+      <form class="order-form" id="orderForm" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+
+        <label for="size">Pack size</label>
+        <select id="size" name="size"><!-- options are filled in by js/script.js --></select>
+
+        <label for="qty">How many packs?</label>
+        <input id="qty" name="qty" type="number" min="1" value="1" required>
+
+        <label for="method">Delivery or pickup?</label>
+        <select id="method" name="method">
+          <option>Delivery</option>
+          <option>Pickup</option>
+        </select>
+
+        <label for="address">Your area, hostel or address</label>
+        <input id="address" name="address" type="text" required>
+
+        <label for="note">Anything else? (optional)</label>
+        <textarea id="note" name="note" rows="3"></textarea>
+
+        <p class="form-error" id="formError" role="alert"></p>
+        <button class="btn btn-gold" type="submit">Send order on WhatsApp</button>
+      </form>
+    </section>
+
+    <!-- ========== 7. FREQUENTLY ASKED QUESTIONS (works without JavaScript) ========== -->
+    <section class="section" id="faq">
+      <h2>Questions</h2>
+      <details><summary>Where do you deliver?</summary>
+        <!-- EDIT HERE: your real delivery areas and fees -->
+        <p>[Add your delivery areas and delivery fee here.]</p></details>
+      <details><summary>How do I pay?</summary>
+        <!-- EDIT HERE: your payment details -->
+        <p>[Add how customers pay, for example bank transfer, after we confirm your order on WhatsApp.]</p></details>
+      <details><summary>What is in the garri?</summary>
+        <p>Cassava only.</p></details>
+      <details><summary>Can I buy in bulk?</summary>
+        <p>Yes. Choose the 5 kg pack, or message us for larger orders.</p></details>
+    </section>
+
+  </main>
+
+  <!-- ========== 8. FOOTER ========== -->
+  <footer class="site-footer">
+    <p class="footer-brand">Birah's Gold <span>by Ribirada Global</span></p>
+    <!-- EDIT HERE: your WhatsApp link is built from the number in js/script.js -->
+    <p><a id="footerWhatsapp" href="#">WhatsApp: 09135441007</a></p>
+    <!-- EDIT HERE: put your Instagram link in the href, then delete this comment -->
+    <p><a href="#">Instagram: [your handle]</a></p>
+    <!-- EDIT HERE: add the NAFDAC number here only after you are registered -->
+    <p class="fine">&copy; <span id="year"></span> Ribirada Global</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+/* =====================================================
+   BIRAH'S GOLD: STYLES
+   Change colours and fonts in section 1. Everything else
+   uses these variables, so one change updates the whole site.
+   ===================================================== */
+
+/* ---------- 1. COLOURS AND FONTS (EDIT HERE) ---------- */
+:root {
+  --green-dark: #0E2F1B;   /* deepest green: dark sections */
+  --green: #1F4D2B;        /* main brand green */
+  --gold: #E3B341;         /* gold accents */
+  --gold-dark: #8A6410;    /* gold for text on light backgrounds */
+  --cream: #FBF4E2;        /* light background */
+  --sand: #F3E6C8;         /* alternate light background */
+  --text: #1E2A20;         /* body text */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', Arial, sans-serif;
+}
+
+/* ---------- 2. BASIC RESET ---------- */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--font-body); color: var(--text); background: var(--cream); line-height: 1.6; }
+img { max-width: 100%; display: block; }
+h1, h2, h3 { font-family: var(--font-heading); margin: 0 0 .5em; line-height: 1.15; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--gold); outline-offset: 2px;   /* visible keyboard focus */
+}
+
+/* ---------- 3. BUTTONS ---------- */
+.btn { display: inline-block; min-height: 44px; padding: 12px 26px; border-radius: 40px; border: 2px solid transparent;
+  font: 600 1rem var(--font-body); text-decoration: none; cursor: pointer; }
+.btn-gold { background: var(--gold); color: var(--green-dark); }
+.btn-gold:hover { background: #f0c35a; }
+.btn-outline { border-color: var(--gold); color: var(--cream); }
+.btn-outline:hover { background: rgba(227, 179, 65, .15); }
+.btn-green { background: var(--green); color: var(--cream); }
+.btn-green:hover { background: var(--green-dark); }
+
+/* ---------- 4. NAVIGATION BAR ---------- */
+.site-header { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 5%; background: var(--green-dark); }
+.logo { font: 800 1.5rem var(--font-heading); color: var(--cream); text-decoration: none; }
+.main-nav { display: flex; gap: 22px; align-items: center; }
+.main-nav a { color: var(--cream); text-decoration: none; }
+.main-nav a:hover { color: var(--gold); }
+.main-nav .nav-order { background: var(--gold); color: var(--green-dark); padding: 8px 18px; border-radius: 30px; font-weight: 600; }
+.menu-toggle { display: none; min-height: 44px; padding: 8px 16px; background: none; border: 2px solid var(--gold); color: var(--cream);
+  border-radius: 30px; font: 600 1rem var(--font-body); }
+
+/* ---------- 5. HERO ---------- */
+.hero { display: flex; align-items: center; gap: 48px; padding: 72px 5%; background: linear-gradient(160deg, var(--green-dark), var(--green)); color: var(--cream); }
+.hero-text { flex: 1; }
+.hero-intro { margin: 0; color: var(--gold); font-size: 1.1rem; }
+.hero h1 { font-size: clamp(3.2rem, 9vw, 6.5rem); font-weight: 800; margin: 0; }
+.hero-line { font: 700 clamp(1.4rem, 3vw, 2rem) var(--font-heading); margin: .4em 0 1.2em; max-width: 20ch; }
+.hero-buttons { display: flex; flex-wrap: wrap; gap: 14px; }
+.hero-photo { flex: 1; max-width: 520px; border: 6px solid var(--gold); border-radius: 24px; box-shadow: 0 24px 40px rgba(0, 0, 0, .35); }
+
+/* ---------- 6. GENERAL SECTIONS ---------- */
+.section { padding: 72px 5%; max-width: 1100px; margin: 0 auto; }
+.section h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); color: var(--green); }
+.section-note { margin-top: 0; max-width: 60ch; }
+/* Full-width coloured bands (the content inside stays centred) */
+.section-sand, .section-green { max-width: none; padding-left: max(5%, calc(50% - 550px)); padding-right: max(5%, calc(50% - 550px)); }
+.section-sand { background: var(--sand); }
+.section-green { background: var(--green-dark); color: var(--cream); }
+.section-green h2 { color: var(--gold); }
+
+/* ---------- 7. PACKS ---------- */
+.pack-row { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-end; justify-content: center; margin-top: 36px; }
+.pack-item { flex: 1 1 240px; max-width: 300px; text-align: center; }
+/* The pack drawings: change the heights to resize them */
+.pack { margin: 0 auto 18px; width: 70%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  background: var(--green-dark); color: var(--cream); border: 4px solid var(--gold); border-radius: 12px; box-shadow: 0 16px 24px rgba(14, 47, 27, .3); }
+.pack span { font: 800 1.6rem var(--font-heading); }
+.pack b { color: var(--gold); letter-spacing: .3em; padding-left: .3em; }
+.pack i { margin-top: 10px; padding: 4px 12px; border-radius: 20px; background: var(--gold); color: var(--green-dark); font-style: normal; font-weight: 600; }
+.pack-small { height: 190px; }
+.pack-medium { height: 240px; }
+.pack-large { height: 300px; }
+.price { font-weight: 600; color: var(--gold-dark); margin: 0 0 6px; }
+
+/* ---------- 8. WHY BIRAH'S GOLD ---------- */
+.why-row { display: flex; flex-wrap: wrap; gap: 32px; margin-top: 28px; }
+.why-item { flex: 1 1 240px; padding-top: 16px; border-top: 3px solid var(--gold-dark); }
+.why-item h3 { color: var(--green); }
+
+/* ---------- 9. HOW TO ORDER ---------- */
+.steps { padding-left: 1.2em; max-width: 60ch; }
+.steps li { margin-bottom: 10px; }
+
+/* ---------- 10. ORDER FORM ---------- */
+.order-form { display: grid; gap: 8px; max-width: 520px; margin-top: 24px; }
+.order-form label { font-weight: 600; margin-top: 8px; }
+.order-form input, .order-form select, .order-form textarea { width: 100%; min-height: 44px; padding: 10px 12px; border: 2px solid var(--cream);
+  border-radius: 10px; font: 1rem var(--font-body); }
+.order-form .btn { margin-top: 16px; justify-self: start; }
+.form-error { color: #FFB4A8; margin: 6px 0 0; min-height: 1.4em; }  /* message shown when a field is empty */
+
+/* ---------- 11. FAQ ---------- */
+details { border-bottom: 1px solid var(--gold-dark); padding: 14px 0; max-width: 700px; }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin: 10px 0 0; }
+
+/* ---------- 12. FOOTER ---------- */
+.site-footer { background: var(--green-dark); color: var(--cream); padding: 40px 5%; text-align: center; }
+.site-footer a { color: var(--gold); }
+.footer-brand { font: 800 1.4rem var(--font-heading); margin: 0 0 8px; }
+.footer-brand span { font: 400 1rem var(--font-body); }
+.fine { font-size: .85rem; opacity: .8; }
+
+/* ---------- 13. PHONES AND SMALL SCREENS ---------- */
+@media (max-width: 800px) {
+  .menu-toggle { display: block; }
+  .main-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: flex-start;
+    padding: 16px 5%; background: var(--green-dark); }
+  .main-nav.open { display: flex; }               /* shown when the Menu button is tapped */
+  .hero { flex-direction: column; padding: 48px 5%; }
+  .section { padding: 48px 5%; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
